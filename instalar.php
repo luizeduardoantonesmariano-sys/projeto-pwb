@@ -41,13 +41,11 @@ $sql = "CREATE TABLE IF NOT EXISTS cliente (
 $resultado = mysqli_query($conexao, $sql);
 if($resultado == 1)
 {
-    echo "<br> Tabela Cliente instalado com sucesso";
+    header('location: index.php?mensagem=Cadastrado com sucesso');
 }
 else
 {
-    echo "Houve um erro ao rodar a instalação";
+    header('location: index.php?Houve um erro ao rodar a instalação');
 }
-
-
 
 ?>
