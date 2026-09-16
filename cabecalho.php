@@ -18,13 +18,18 @@
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav">
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="./index.php">Home</a>
+          <a class="nav-link active" aria-current="page" href="./index.php">
+            Home
+          </a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="./usuarios.php">usuarios</a>
+          <a class="nav-link" href="./usuarios.php">Usuários</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">Pricing</a>
+          <a class="nav-link" href="./instalar.php">Instalar Banco</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./cliente.php">clientes</a>
         </li>
         <li class="nav-item">
           <a class="nav-link disabled" aria-disabled="true">Disabled</a>
@@ -33,7 +38,5 @@
     </div>
   </div>
 </nav>
-<div class="container h-75 pt-5 ">
- 
-
-
+<div class="container h-75 pt-5">
+ <!-- https://github.com/fcgraciano/projetopwb.git -->
